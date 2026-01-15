@@ -1,0 +1,51 @@
+<template>
+    <lightning-card title="Activate Product">
+        <template if:false={isProductAttached}>
+            <!-- BODY -->
+                <div class="slds-var-p-horizontal_medium slds-var-p-bottom_medium">
+                    <lightning-input label="Email" value={emailVal} disabled></lightning-input>
+                    <lightning-combobox name="Product Name"
+                                        options={productOptions}
+                                        value={selectedValue}
+                                        onchange={handleProductSelect}></lightning-combobox>
+                </div>
+
+                <!-- FOOTER -->
+                <div class="slds-var-p-around_medium slds-text-align_center">
+                  <lightning-button
+                        variant="brand"
+                        label="Add Product"
+                        class="slds-var-m-left_small"
+                        onclick={handleProductAttachment}>
+                    </lightning-button>
+                </div>
+        </template>
+        <template if:true={isProductAttached}>
+           <template if:false={isProductActivated}>
+             <!-- BODY -->
+                <div class="slds-var-p-horizontal_medium slds-var-p-bottom_medium">
+                    <lightning-input label="Email" value={emailVal} disabled></lightning-input>
+                    <lightning-input label="Product" value={productVal} disabled></lightning-input>
+                    
+                </div>
+
+                <!-- FOOTER -->
+                <div class="slds-var-p-around_medium slds-text-align_center">
+                    <lightning-button
+                        variant="brand"
+                        label="Activate Product"
+                        class="slds-var-m-left_small"
+                        onclick={handleProductActivation}>
+                    </lightning-button>
+                </div>
+           </template>
+           <template if:true={isProductActivated}>
+                <div class="slds-box slds-theme_alert-texture slds-theme_info slds-var-m-around_medium">
+                        <strong>Product attached to this Account is already activated. Please ask customer to contact the store for further assistance.</strong>
+                    </div>
+
+           </template>
+        </template>
+        
+    </lightning-card>
+</template>

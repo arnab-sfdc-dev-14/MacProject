@@ -1,0 +1,11 @@
+<template>
+    <lightning-modal-header label="Validate Phone"></lightning-modal-header>
+    <lightning-modal-body> 
+        <p> Phone Number - {phoneNumber} </p>
+        <lightning-button label="GET OTP" type="submit" variant="brand" class="slds-p-around_medium" onclick={handleValidation} disabled={getOTPBtn}></lightning-button>
+        <p> {otpValue} </p>    
+    </lightning-modal-body>
+    <lightning-modal-footer>
+        <lightning-button label="Validate OTP" onclick={handleUpdateVerificationStatus} disabled={isOTPFetched}></lightning-button>
+    </lightning-modal-footer>
+</template>

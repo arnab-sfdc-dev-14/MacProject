@@ -1,0 +1,84 @@
+<template>
+    <div class="slds-p-around_large">
+
+        <!-- Header Section -->
+        <div class="slds-text-align_center slds-m-bottom_large">
+            <h1 class="slds-text-heading_large">
+                Customet Support Portal - Agentforce AI Bot
+            </h1>
+            <p class="slds-text-body_regular slds-m-top_small">
+                Manage your account, products, and support requests from one place.
+            </p>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="slds-grid slds-wrap slds-gutters">
+
+            <!-- Account -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                <lightning-card title="My Account">
+                    <div class="slds-p-around_medium">
+                        <p>
+                            View your account details, phone verification status,
+                            and linked products.
+                        </p>
+                        <div class="slds-m-top_medium">
+                            <lightning-button
+                                label="Go to My Account"
+                                variant="brand"
+                                onclick={navigateToAccount}>
+                            </lightning-button>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <!-- Products -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                <lightning-card title="My Products">
+                    <div class="slds-p-around_medium">
+                        <p>
+                            Check product activation status and activate
+                            newly purchased products.
+                        </p>
+                        <div class="slds-m-top_medium">
+                            <lightning-button
+                                label="View Products"
+                                variant="brand"
+                                onclick={navigateToProducts}>
+                            </lightning-button>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <!-- Support -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                <lightning-card title="Support & Help">
+                    <div class="slds-p-around_medium">
+                        <p>
+                            Raise support requests, track existing cases,
+                            or chat with our virtual assistant.
+                        </p>
+                        <div class="slds-m-top_medium">
+                            <lightning-button
+                                label="Get Support"
+                                variant="brand"
+                                onclick={navigateToSupport}>
+                            </lightning-button>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+        </div>
+
+        <!-- Bot CTA -->
+        <div class="slds-m-top_x-large slds-text-align_center">
+            <p class="slds-text-body_regular">
+                Need quick help? Chat with our virtual assistant.
+            </p>
+        </div>
+
+    </div>
+</template>

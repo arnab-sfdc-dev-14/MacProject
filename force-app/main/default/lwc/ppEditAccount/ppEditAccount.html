@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Edit Account">
+        <lightning-record-edit-form object-api-name="Account" record-id={recordId}>
+            <lightning-input-field field-name="Name" disabled=true></lightning-input-field>
+            <lightning-input-field field-name="Email__c" disabled=true></lightning-input-field>
+            <lightning-input-field field-name="Phone" disabled={isPhoneValidated}></lightning-input-field>
+            <lightning-input-field field-name="Description" ></lightning-input-field>
+            <lightning-input-field field-name="Type" ></lightning-input-field>
+            
+            <div class="slds-var-m-top_medium">
+                    <lightning-button variant="neutral" label="Cancel" onclick={handleCancel}></lightning-button>
+                    <lightning-button variant="brand" type="submit" label="Update" disabled={isUpdateAllowed} onclick={handleUpdateAccount}></lightning-button>
+                    <lightning-button variant="brand" type="button" label="Validate Phone" disabled={isPhoneValidated} onclick={handleValidate}> </lightning-button>
+               </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>
